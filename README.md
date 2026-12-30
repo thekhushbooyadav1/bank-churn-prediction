@@ -1,38 +1,100 @@
+
 # Bank Customer Churn Prediction
 
-Predicts whether a bank customer is likely to leave the bank or stay.
+A Machine Learning project that predicts whether a bank customer is likely to leave the bank or stay. The project uses Logistic Regression and provides an interactive web application built with Streamlit.
 
-## Workflow
-Data Loading → EDA → Preprocessing → Train/Validation/Test Split →
-Scaling → Logistic Regression → Threshold Selection → Evaluation → Streamlit App
+## 🚀 Live Demo
 
-## Tech Stack
-Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib, Streamlit
+**Try the application here:**
+[https://smart-churn-analytics.streamlit.app/](https://smart-churn-analytics.streamlit.app/)
 
-## Model
-- Algorithm: Logistic Regression
-- Classification threshold: 0.3 (selected on validation data)
+## 📌 Project Overview
 
-## Results (Test Set)
-| Metric    | Score |
-|-----------|-------|
-| Accuracy  | __ |
-| Precision | __ |
-| Recall    | __ |
-| F1 Score  | __ |
-| ROC-AUC   | __ |
+Customer churn is an important challenge for banks. Identifying customers who are likely to leave can help banks improve customer retention.
 
-## Project Files
-- `Customer_Churn_Prediction_Clean.ipynb` : analysis and model training
-- `app.py` : Streamlit web app
-- `churn_model.pkl` : saved model and scaler
-- `requirements.txt` : required libraries
+This project analyzes customer data, trains a machine learning model, and predicts the probability of customer churn.
 
-## Run Locally
+## 🔄 Workflow
+
+Data Loading → Exploratory Data Analysis → Data Preprocessing → Train/Validation/Test Split → Feature Scaling → Logistic Regression → Threshold Selection → Model Evaluation → Streamlit Deployment
+
+## 🛠️ Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Joblib
+- Streamlit
+
+## 🤖 Model Details
+
+- **Algorithm:** Logistic Regression
+- **Classification Threshold:** 0.3
+- **Threshold Selection:** Based on validation-set F1 Score
+- **Data Splitting:** Stratified Train/Validation/Test Split
+
+## 📊 Model Performance
+
+Evaluated on the unseen test dataset.
+
+| Metric    |  Score |
+| --------- | -----: |
+| Accuracy  | 80.62% |
+| Precision | 53.64% |
+| Recall    | 61.91% |
+| F1 Score  | 57.48% |
+| ROC-AUC   | 81.45% |
+
+## 📁 Project Structure
+
+```text
+bank-churn-prediction/
+│
+├── Customer_Churn_Prediction
+├── app.py
+├── churn_model.pkl
+├── requirements.txt
+└── README.md
+```
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+```bash
+https://github.com/thekhushbooyadav1
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd bank-churn-prediction
+```
+
+3. Install the required libraries:
+
 ```bash
 pip install -r requirements.txt
+```
+
+4. Run the Streamlit application:
+
+```bash
 streamlit run app.py
 ```
 
-## Live Demo
-Add your Streamlit link here
+## 🔮 Future Improvements
+
+- Experiment with additional machine learning algorithms.
+- Improve model performance through hyperparameter tuning.
+- Add feature importance analysis.
+- Improve the interactive prediction dashboard.
+
+## 👩‍💻 Author
+
+**Khushboo Yadav**
+
+Machine Learning | Python | Data Science
